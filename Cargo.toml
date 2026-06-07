@@ -1,0 +1,10 @@
+[workspace]
+members = [
+  "crates/application",
+  "crates/bootstraper",
+  "crates/domain",
+  "crates/infrastructure",
+  "crates/presentation"
+]
+resolver = "3"
+
